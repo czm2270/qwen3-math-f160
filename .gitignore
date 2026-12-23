@@ -1,0 +1,21 @@
+# Deny by default. Only source, docs and the two recipe manifests are tracked.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/reproduce.py
+!/config/
+!/config/inputs.json
+!/config/recipe.json
+!/f160/
+!/f160/*.py
+!/tests/
+!/tests/test_*.py
+!/tools/
+!/tools/compare.py
+!/tools/prepare_data.py
+!/requirements/
+!/requirements/*.txt
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml

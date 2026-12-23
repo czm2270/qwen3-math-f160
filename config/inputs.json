@@ -1,0 +1,67 @@
+{
+  "SFT": {
+    "model.safetensors": "5cdb9ec6c52eea3ccaf5b0d5880a2fa4709e5f09dbaedb69fabe5c2b1e737ddc",
+    "config.json": "9a3ab508657c997321a62fe11340d8dcc6bfeb921c1f98d96fe09e665d8ddc3d",
+    "generation_config.json": "ce8f331663b06a8432e8531185822a55f95cc92cde3ff9518e05e0c73d6918d3",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "tokenizer_config.json": "6757d3f6d03f71bb2d1e30322425842118b5bfbb51a2696a3311ac21086f249a",
+    "chat_template.jinja": "8673dc788378c69c2a7a53f4f55724532eebd68cf78b0ca2fb1869101be15f9c",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "F160": {
+    "model.safetensors": "e84fee035440d5e16ea2410f646fd81fbe33d099c713febfeaf182f421db66d3",
+    "config.json": "9a3ab508657c997321a62fe11340d8dcc6bfeb921c1f98d96fe09e665d8ddc3d",
+    "generation_config.json": "ce8f331663b06a8432e8531185822a55f95cc92cde3ff9518e05e0c73d6918d3",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "tokenizer_config.json": "6757d3f6d03f71bb2d1e30322425842118b5bfbb51a2696a3311ac21086f249a",
+    "chat_template.jinja": "8673dc788378c69c2a7a53f4f55724532eebd68cf78b0ca2fb1869101be15f9c",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "assets": {
+    "train.jsonl": "68221f80b4a82180551acdde24610bb06ea485cb91c3e513877757c33c6718e0",
+    "evaluator/evaluate.py": "3ced04451e6014c947eefa9dfd8924d14d380cadaa30240bd79225c112bf54c5",
+    "evaluator/math_common.py": "284e294e89b65f512a9c27579ab916e9a7602c8788a949c00e06cb3bc2c79c8c",
+    "evaluator/repetition.py": "aca25a765e69203b8b3908bebad5efc64aa3e838d49eba56e0637b3b1810b953",
+    "scorer/evaluate.py": "3be2c03941f776092ddb9be3e1cc237fdb568ba4bab2604333e2bddf6c470f79"
+  },
+  "eval_set": {
+    "validation.jsonl": "620509cb2ec56c4f3ce4447594941624f11467895b2f9bb7dcfed9acca9b143f"
+  },
+  "records": {
+    "history/rollouts.csv": "e92bf1b1a7f940c94ebf69a5684be752c9c3155552bef6d03d8a65b3665bef2b",
+    "history/updates.csv": "655c2841cf83aba2e29241a89b694b97f93fe4f82164954efdee8ff942b70ca9",
+    "predictions/1000/F__public.jsonl": "4145bf3d6f241e370c0ccb47c688bae21525889d21678b347132ebaabfb44630",
+    "predictions/1000/RL_best__public.jsonl": "ae880cbdedd9b4971eeea3ae9a7efec42ac620449ada50b6a06f668193cbf8c5",
+    "predictions/128/F__public.jsonl": "7f8679278969385259aa8ed51658064e5754ff12633c6ca6d03481b68a925875",
+    "predictions/128/RL_best__public.jsonl": "aae7181afba434b547daeef44ecb59341648ec7697e1ce846cb273c75a786a7c"
+  },
+  "upstream": {
+    "filters/check.jsonl": "c4d0c2f330b048f1a3696969d81457a2ba0bb1b77db992d0e03ae6eecc7a7265",
+    "filters/dev.jsonl": "b0bb1f27eeab52eb0d090eff46de915f06ce3581a41070aa1fcb81dd80cd5c8c",
+    "filters/probe.jsonl": "f97bc8344c00974fba467a74486b8f5d3f8da10d9fd92b4c2e7b3f83c35317c3",
+    "filters/reserved.json": "03456a45feb4faf209390d1c2ba591aa9bb9dc46fb3646d2d9f2df3e8d6d11d5",
+    "upstream/data/rl/batches.jsonl": "f30eac77c93440725bdf4dace9799938a2525ae45155b245fb8e9d224c9727e2",
+    "upstream/data/rl/train_v3_RL.jsonl": "015db2d2f1bd6537fa7a5a25e24fc8750bb4b36b1d55c1972db78d2503ee5d94",
+    "upstream/data/rl/train_v4_RL.jsonl": "bdd701a2cdd417b37426cbbc59ff8eb420bab59991bb25f446db80d6c3c0d3fd",
+    "upstream/data/sft/dev.jsonl.gz": "450f8214c7e84d45a84b4f3e2931a0131f7540bb7346ceff7bb5c1ad221b5824",
+    "upstream/data/sft/train.jsonl.gz": "e0950ace17d51d1acfa45b6a72662bbb7c58fb50de697f104a2ac80f63a092c2",
+    "upstream/requirements-train.txt": "85b690beccb7db4e0a450770dd2f165b252fa2b3a5cc5d3c17a699e6e9798d7c",
+    "upstream/results/training.json": "fc4c68e58d2a5262afbbaec5d9fbcafa783f7cb3ba25d1fca339bd88d6492fb3",
+    "upstream/sft/chat_template.jinja": "8673dc788378c69c2a7a53f4f55724532eebd68cf78b0ca2fb1869101be15f9c",
+    "upstream/sft/config.json": "d6efd12fca263a9d8c7945d013a51cc2c00b7b5f60f0abfb4024fdd3efa398d0",
+    "upstream/sft/evaluate.py": "987c97b39aad5eb173ec2cc80eb2d742c0306cf1c4ebcc9cfcb44ffe74965fcb",
+    "upstream/sft/math_common.py": "284e294e89b65f512a9c27579ab916e9a7602c8788a949c00e06cb3bc2c79c8c",
+    "upstream/sft/sft_budget.py": "e47a032879678300a1f758ade36c65dc4f7de51ccb00523419933d82caeadef7",
+    "upstream/sft/train.py": "78041e9527ad713a9b84e1be6b0d1ea2502eb8c28c2fda21002127ec37e49f93",
+    "upstream/sft/train_sft.py": "f3c5180ff4d7fd3b665e8348f2ee2f48577884a0a046f251cc37f2e7a778cc6d",
+    "upstream/sft/write_handoff.py": "11152e9d63c5e39cd7df6cd58d4f192abc99e6d3d12d68af3a161013ae707850",
+    "upstream/tools/prepare_sft.py": "8376c910a8d0da65ddc64ba5561f5f3eae53ef526c32a92f561d29cef4f18c3d",
+    "upstream/tools/run.sh": "9a4c7c73ec8e63483d8df8850ebd2d747862b1dca343f69b862a7143792fa8ca"
+  }
+}
