@@ -1,9 +1,15 @@
-# Deny by default. Only source, docs and the two recipe manifests are tracked.
+# Track only reviewed sources, docs and aggregate results.
 *
 !/.gitignore
 !/.gitattributes
 !/README.md
 !/reproduce.py
+!/replay_rollouts.py
+!/docs/
+!/docs/study.md
+!/docs/rollouts.svg
+!/results/
+!/results/study.json
 !/config/
 !/config/inputs.json
 !/config/recipe.json
@@ -14,6 +20,10 @@
 !/tools/
 !/tools/compare.py
 !/tools/prepare_data.py
+!/tools/study.py
+!/tools/plot.py
+!/tools/curriculum.py
+!/tools/features.py
 !/requirements/
 !/requirements/*.txt
 !/.github/

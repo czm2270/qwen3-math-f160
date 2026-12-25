@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 424" role="img" aria-labelledby="title desc">
+<title id="title">F160 · Mixed groups per rollout</title>
+<desc id="desc">Teal shows effective groups from the initial queue. Gold shows additional effective groups contributed by replenishment. All 80 rounds reach the minimum of 20 groups.</desc>
+<rect width="1160" height="424" fill="#f6f8fa" rx="14"/>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="34" y="41" fill="#132e42" text-anchor="start" font-size="23" font-weight="700">F160   /   Mixed groups per rollout</text>
+<text x="1124" y="40" fill="#132e42" text-anchor="end" font-size="18" font-weight="600">22 of 80 rounds needed replenishment</text>
+<rect x="35" y="63" width="13" height="13" fill="#167c77"/>
+<text x="57" y="75" fill="#415d71" text-anchor="start" font-size="16" font-weight="400">Initial queue  ·  1,758</text>
+<rect x="245" y="63" width="13" height="13" fill="#e89732"/>
+<text x="267" y="75" fill="#415d71" text-anchor="start" font-size="16" font-weight="400">From replenishment  ·  123</text>
+<text x="1124" y="75" fill="#415d71" text-anchor="end" font-size="16" font-weight="400">1 group = 4 answers with at least one correct and one wrong</text>
+<text x="52" y="315" fill="#415d71" text-anchor="end" font-size="15" font-weight="400">0</text>
+<path d="M62 310H1105" stroke="#d8e1e6" stroke-width="1"/>
+<text x="52" y="255" fill="#415d71" text-anchor="end" font-size="15" font-weight="400">10</text>
+<path d="M62 250H1105" stroke="#d8e1e6" stroke-width="1"/>
+<text x="52" y="195" fill="#415d71" text-anchor="end" font-size="15" font-weight="400">20</text>
+<path d="M62 190H1105" stroke="#d8e1e6" stroke-width="1"/>
+<text x="52" y="135" fill="#415d71" text-anchor="end" font-size="15" font-weight="400">30</text>
+<path d="M62 130H1105" stroke="#d8e1e6" stroke-width="1"/>
+<g><title>Round 1: 18 + 7 = 25</title>
+<rect x="64" y="202" width="10" height="108" fill="#167c77"/>
+<rect x="64" y="160" width="10" height="42" fill="#e89732"/>
+<text x="69" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">1</text>
+</g>
+<g><title>Round 2: 22 + 0 = 22</title>
+<rect x="77" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 3: 26 + 0 = 26</title>
+<rect x="90" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 4: 28 + 0 = 28</title>
+<rect x="103" y="142" width="10" height="168" fill="#167c77"/>
+</g>
+<g><title>Round 5: 24 + 0 = 24</title>
+<rect x="116" y="166" width="10" height="144" fill="#167c77"/>
+</g>
+<g><title>Round 6: 19 + 5 = 24</title>
+<rect x="129" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="129" y="166" width="10" height="30" fill="#e89732"/>
+</g>
+<g><title>Round 7: 26 + 0 = 26</title>
+<rect x="142" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 8: 20 + 0 = 20</title>
+<rect x="155" y="190" width="10" height="120" fill="#167c77"/>
+</g>
+<g><title>Round 9: 25 + 0 = 25</title>
+<rect x="168" y="160" width="10" height="150" fill="#167c77"/>
+</g>
+<g><title>Round 10: 23 + 0 = 23</title>
+<rect x="181" y="172" width="10" height="138" fill="#167c77"/>
+<text x="186" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">10</text>
+</g>
+<g><title>Round 11: 27 + 0 = 27</title>
+<rect x="194" y="148" width="10" height="162" fill="#167c77"/>
+</g>
+<g><title>Round 12: 26 + 0 = 26</title>
+<rect x="207" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 13: 26 + 0 = 26</title>
+<rect x="220" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 14: 25 + 0 = 25</title>
+<rect x="233" y="160" width="10" height="150" fill="#167c77"/>
+</g>
+<g><title>Round 15: 27 + 0 = 27</title>
+<rect x="246" y="148" width="10" height="162" fill="#167c77"/>
+</g>
+<g><title>Round 16: 32 + 0 = 32</title>
+<rect x="259" y="118" width="10" height="192" fill="#167c77"/>
+</g>
+<g><title>Round 17: 21 + 0 = 21</title>
+<rect x="272" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 18: 20 + 0 = 20</title>
+<rect x="285" y="190" width="10" height="120" fill="#167c77"/>
+</g>
+<g><title>Round 19: 23 + 0 = 23</title>
+<rect x="298" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 20: 24 + 0 = 24</title>
+<rect x="311" y="166" width="10" height="144" fill="#167c77"/>
+<text x="316" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">20</text>
+</g>
+<g><title>Round 21: 23 + 0 = 23</title>
+<rect x="324" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 22: 18 + 8 = 26</title>
+<rect x="337" y="202" width="10" height="108" fill="#167c77"/>
+<rect x="337" y="154" width="10" height="48" fill="#e89732"/>
+</g>
+<g><title>Round 23: 15 + 5 = 20</title>
+<rect x="350" y="220" width="10" height="90" fill="#167c77"/>
+<rect x="350" y="190" width="10" height="30" fill="#e89732"/>
+</g>
+<g><title>Round 24: 19 + 3 = 22</title>
+<rect x="363" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="363" y="178" width="10" height="18" fill="#e89732"/>
+</g>
+<g><title>Round 25: 17 + 7 = 24</title>
+<rect x="376" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="376" y="166" width="10" height="42" fill="#e89732"/>
+</g>
+<g><title>Round 26: 19 + 6 = 25</title>
+<rect x="389" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="389" y="160" width="10" height="36" fill="#e89732"/>
+</g>
+<g><title>Round 27: 21 + 0 = 21</title>
+<rect x="402" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 28: 21 + 0 = 21</title>
+<rect x="415" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 29: 24 + 0 = 24</title>
+<rect x="428" y="166" width="10" height="144" fill="#167c77"/>
+</g>
+<g><title>Round 30: 17 + 8 = 25</title>
+<rect x="441" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="441" y="160" width="10" height="48" fill="#e89732"/>
+<text x="446" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">30</text>
+</g>
+<g><title>Round 31: 23 + 0 = 23</title>
+<rect x="454" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 32: 22 + 0 = 22</title>
+<rect x="467" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 33: 21 + 0 = 21</title>
+<rect x="480" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 34: 19 + 3 = 22</title>
+<rect x="493" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="493" y="178" width="10" height="18" fill="#e89732"/>
+</g>
+<g><title>Round 35: 17 + 4 = 21</title>
+<rect x="506" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="506" y="184" width="10" height="24" fill="#e89732"/>
+</g>
+<g><title>Round 36: 25 + 0 = 25</title>
+<rect x="519" y="160" width="10" height="150" fill="#167c77"/>
+</g>
+<g><title>Round 37: 17 + 3 = 20</title>
+<rect x="532" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="532" y="190" width="10" height="18" fill="#e89732"/>
+</g>
+<g><title>Round 38: 16 + 4 = 20</title>
+<rect x="545" y="214" width="10" height="96" fill="#167c77"/>
+<rect x="545" y="190" width="10" height="24" fill="#e89732"/>
+</g>
+<g><title>Round 39: 18 + 6 = 24</title>
+<rect x="558" y="202" width="10" height="108" fill="#167c77"/>
+<rect x="558" y="166" width="10" height="36" fill="#e89732"/>
+</g>
+<g><title>Round 40: 24 + 0 = 24</title>
+<rect x="571" y="166" width="10" height="144" fill="#167c77"/>
+<text x="576" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">40</text>
+</g>
+<g><title>Round 41: 21 + 0 = 21</title>
+<rect x="584" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 42: 19 + 5 = 24</title>
+<rect x="597" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="597" y="166" width="10" height="30" fill="#e89732"/>
+</g>
+<g><title>Round 43: 21 + 0 = 21</title>
+<rect x="610" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 44: 22 + 0 = 22</title>
+<rect x="623" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 45: 14 + 7 = 21</title>
+<rect x="636" y="226" width="10" height="84" fill="#167c77"/>
+<rect x="636" y="184" width="10" height="42" fill="#e89732"/>
+<text x="641" y="334" fill="#132e42" text-anchor="middle" font-size="15" font-weight="700">45</text>
+</g>
+<g><title>Round 46: 20 + 0 = 20</title>
+<rect x="649" y="190" width="10" height="120" fill="#167c77"/>
+</g>
+<g><title>Round 47: 18 + 5 = 23</title>
+<rect x="662" y="202" width="10" height="108" fill="#167c77"/>
+<rect x="662" y="172" width="10" height="30" fill="#e89732"/>
+</g>
+<g><title>Round 48: 22 + 0 = 22</title>
+<rect x="675" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 49: 23 + 0 = 23</title>
+<rect x="688" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 50: 21 + 0 = 21</title>
+<rect x="701" y="184" width="10" height="126" fill="#167c77"/>
+<text x="706" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">50</text>
+</g>
+<g><title>Round 51: 23 + 0 = 23</title>
+<rect x="714" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 52: 19 + 6 = 25</title>
+<rect x="727" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="727" y="160" width="10" height="36" fill="#e89732"/>
+</g>
+<g><title>Round 53: 22 + 0 = 22</title>
+<rect x="740" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 54: 28 + 0 = 28</title>
+<rect x="753" y="142" width="10" height="168" fill="#167c77"/>
+</g>
+<g><title>Round 55: 26 + 0 = 26</title>
+<rect x="766" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 56: 19 + 6 = 25</title>
+<rect x="779" y="196" width="10" height="114" fill="#167c77"/>
+<rect x="779" y="160" width="10" height="36" fill="#e89732"/>
+</g>
+<g><title>Round 57: 17 + 7 = 24</title>
+<rect x="792" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="792" y="166" width="10" height="42" fill="#e89732"/>
+</g>
+<g><title>Round 58: 15 + 8 = 23</title>
+<rect x="805" y="220" width="10" height="90" fill="#167c77"/>
+<rect x="805" y="172" width="10" height="48" fill="#e89732"/>
+</g>
+<g><title>Round 59: 21 + 0 = 21</title>
+<rect x="818" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 60: 25 + 0 = 25</title>
+<rect x="831" y="160" width="10" height="150" fill="#167c77"/>
+<text x="836" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">60</text>
+</g>
+<g><title>Round 61: 23 + 0 = 23</title>
+<rect x="844" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 62: 21 + 0 = 21</title>
+<rect x="857" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 63: 27 + 0 = 27</title>
+<rect x="870" y="148" width="10" height="162" fill="#167c77"/>
+</g>
+<g><title>Round 64: 23 + 0 = 23</title>
+<rect x="883" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 65: 22 + 0 = 22</title>
+<rect x="896" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 66: 18 + 3 = 21</title>
+<rect x="909" y="202" width="10" height="108" fill="#167c77"/>
+<rect x="909" y="184" width="10" height="18" fill="#e89732"/>
+</g>
+<g><title>Round 67: 21 + 0 = 21</title>
+<rect x="922" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 68: 21 + 0 = 21</title>
+<rect x="935" y="184" width="10" height="126" fill="#167c77"/>
+</g>
+<g><title>Round 69: 26 + 0 = 26</title>
+<rect x="948" y="154" width="10" height="156" fill="#167c77"/>
+</g>
+<g><title>Round 70: 23 + 0 = 23</title>
+<rect x="961" y="172" width="10" height="138" fill="#167c77"/>
+<text x="966" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">70</text>
+</g>
+<g><title>Round 71: 20 + 0 = 20</title>
+<rect x="974" y="190" width="10" height="120" fill="#167c77"/>
+</g>
+<g><title>Round 72: 25 + 0 = 25</title>
+<rect x="987" y="160" width="10" height="150" fill="#167c77"/>
+</g>
+<g><title>Round 73: 25 + 0 = 25</title>
+<rect x="1000" y="160" width="10" height="150" fill="#167c77"/>
+</g>
+<g><title>Round 74: 29 + 0 = 29</title>
+<rect x="1013" y="136" width="10" height="174" fill="#167c77"/>
+</g>
+<g><title>Round 75: 17 + 7 = 24</title>
+<rect x="1026" y="208" width="10" height="102" fill="#167c77"/>
+<rect x="1026" y="166" width="10" height="42" fill="#e89732"/>
+</g>
+<g><title>Round 76: 22 + 0 = 22</title>
+<rect x="1039" y="178" width="10" height="132" fill="#167c77"/>
+</g>
+<g><title>Round 77: 27 + 0 = 27</title>
+<rect x="1052" y="148" width="10" height="162" fill="#167c77"/>
+</g>
+<g><title>Round 78: 20 + 0 = 20</title>
+<rect x="1065" y="190" width="10" height="120" fill="#167c77"/>
+</g>
+<g><title>Round 79: 23 + 0 = 23</title>
+<rect x="1078" y="172" width="10" height="138" fill="#167c77"/>
+</g>
+<g><title>Round 80: 31 + 0 = 31</title>
+<rect x="1091" y="124" width="10" height="186" fill="#167c77"/>
+<text x="1096" y="334" fill="#415d71" text-anchor="middle" font-size="15" font-weight="400">80</text>
+</g>
+<path d="M62 190H1105" stroke="#132e42" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M35 353H1124" stroke="#d8e1e6" stroke-width="1"/>
+<text x="35" y="392" fill="#132e42" text-anchor="start" font-size="16" font-weight="700">ROUND 45</text>
+<text x="146" y="392" fill="#132e42" text-anchor="start" font-size="18" font-weight="400">14 mixed groups fell below 20. Sampling 18 more questions added 7 mixed groups.</text>
+<text x="1124" y="392" fill="#167c77" text-anchor="end" font-size="18" font-weight="700">21 groups used</text>
+</g></svg>
